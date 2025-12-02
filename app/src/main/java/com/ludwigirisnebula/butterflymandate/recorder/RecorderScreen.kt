@@ -8,6 +8,7 @@ import androidx.compose.ui.unit.dp
 
 @Composable
 fun RecorderScreen() {
+    Text("这里是记录页面")
     var text by remember { mutableStateOf("") }
 
     Column(
